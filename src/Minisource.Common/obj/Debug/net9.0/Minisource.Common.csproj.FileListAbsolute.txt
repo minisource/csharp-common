@@ -11,3 +11,16 @@ E:\Projects\Minisource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Mini
 E:\Projects\Minisource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\refint\Minisource.Common.dll
 E:\Projects\Minisource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.pdb
 E:\Projects\Minisource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\ref\Minisource.Common.dll
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\bin\Debug\net9.0\Minisource.Common.deps.json
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\bin\Debug\net9.0\Minisource.Common.dll
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\bin\Debug\net9.0\Minisource.Common.pdb
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.csproj.AssemblyReference.cache
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.AssemblyInfoInputs.cache
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.AssemblyInfo.cs
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.csproj.CoreCompileInputs.cache
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.sourcelink.json
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.dll
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\refint\Minisource.Common.dll
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\Minisource.Common.pdb
+C:\ActiveProjects\MiniSource\csharp-common\src\Minisource.Common\obj\Debug\net9.0\ref\Minisource.Common.dll

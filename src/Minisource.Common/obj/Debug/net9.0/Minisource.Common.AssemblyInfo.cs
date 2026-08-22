@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyDescriptionAttribute(("Common library for Minisource microservices - Response structures, exceptions, mi" +
     "ddleware, and utilities"))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3141e9284ffc3f5b8a7ef2b455de80c8c2368c32")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c51aa9aada0bf0bdbc525dd5f1d289fd60e76d04")]
 [assembly: System.Reflection.AssemblyProductAttribute("Minisource.Common")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Minisource.Common")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
